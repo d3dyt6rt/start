@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <!-- Основная и тёмная темы -->
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
+    <link id="docsify-dark-theme" rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/core-dark.min.css">
+  </head>
+  <body class="loading sidebar-group-underline sidebar-chevron-right">
+    <div id="app"></div>
+    <script>
+      window.$docsify = {
+        coverpage: true,
+        loadSidebar: true,
+        subMaxLevel: 2,
+      };
+    </script>
+    <!-- Docsify.js -->
+    <script src="//cdn.jsdelivr.net/npm/docsify@5"></script>
+
+    <!-- Наш вынесенный плагин переключения тем -->
+    <script src="theme-switcher.js"></script>
+  </body>
+</html>
